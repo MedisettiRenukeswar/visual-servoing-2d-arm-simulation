@@ -91,18 +91,31 @@ Every frame:
 ## 📂 Project Structure
 
 visual-servoing-2d/
+
 │
+
 ├── assets/
+
 │   ├── sim_visual_servo_moving_circular_trajectory.gif
+
 │   ├── sim_visual_servo_moving_unknown_trajectory.gif
+
 │
+
 ├── arm_math.py                       # Forward & inverse kinematics for 2-link arm
+
 ├── target_motion.py                  # Unpredictable motion generator for moving target
+
 ├── visual_servo_controller.py        # Perception → IK → joint correction feedback loop
+
 │
+
 ├── sim_visual_servo_moving_circular_trajectory.py   # Camera-guided tracking of circular path
-├── sim_visual_servo_moving_unknown_trajectory.py    # Camera-guided tracking of unknown/random path
+
+├── sim_visual_servo_unknown_trajectory.py    # Camera-guided tracking of unknown/random path
+
 │
+
 └── README.md
 
 
@@ -123,12 +136,18 @@ Enable GIF export only when finalizing:
 
 Result is saved to:
 - assets/sim_visual_servo_moving_circular_trajectory.gif
-- assets/sim_visual_servo_moving_unknown_trajectory.gif
+- assets/sim_visual_servo_unknown_trajectory.gif
 
 ---
 
-📸 Preview (GIF)
-![Visual Servoing Simulation](assets/sim_visual_servo_random.gif)
+## 📸 Preview (GIFs)
+
+### 🔵 Visual Servoing — Tracking Circular Target Motion
+![Visual Servoing Circular Motion](assets/sim_visual_servo_moving_circular_target.gif)
+
+### 🔴 Visual Servoing — Tracking Unknown / Random Target Motion
+![Visual Servoing Unknown Motion](assets/sim_visual_servo_unknown_target.gif)
+
 
 ---
 
